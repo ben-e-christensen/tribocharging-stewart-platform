@@ -173,7 +173,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -185,7 +184,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -197,7 +195,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -244,7 +241,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "D"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -521,8 +518,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -664,13 +661,18 @@
       {
         "filename": "probe_daq.kicad_sch",
         "name": "probe_daq",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "6513270e-269e-4d37-b2a7-4de452e6b438"
       }
     ],
-    "used_designators": "",
+    "used_designators": "H1-8",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "6513270e-269e-4d37-b2a7-4de452e6b438",
+      "probe_daq"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

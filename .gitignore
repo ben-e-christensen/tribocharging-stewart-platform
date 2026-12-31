@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Live-plot runs from probe_scope.py
+probe_data/
+
+# PlatformIO builds
+.pio/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
